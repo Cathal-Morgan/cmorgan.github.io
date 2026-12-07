@@ -1,0 +1,44 @@
+body {
+    background-color: #8d7ed9;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    color: #222;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    padding: 20px;
+    border-radius: 25px;
+    background-color: aliceblue;
+}
+
+nav a {
+    margin-right: 16px;
+}
+
+main {
+    margin-top: 20px;
+    margin-right: 40px;
+    min-height: 300px;
+    border-radius: 25px;
+    border: 1px solid #000000;
+    background-color: aliceblue;
+    padding-top: 10px;
+    padding-left: 30px;
+}
+
+footer {
+    padding-top: 12px;
+}
+
+.project-box{
+    margin-top: 20px;
+    border-radius: 25px;
+    border: 1px solid #000000;
+    background-color: aliceblue;
+    padding: 20px; 
+    width: 400px;
+    height: 100px; 
+}
