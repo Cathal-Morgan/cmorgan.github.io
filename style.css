@@ -47,6 +47,7 @@ main {
 }
 
 .section {
+    padding: 20px;
     display: grid;
     grid-template-columns: 180px minmax(0, 1fr);
     gap: 20px;
@@ -70,27 +71,48 @@ main {
     min-width: 0;
 }
 
+.section--cards {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.section--cards .section-text {
+    padding: 16px;
+    border: 1px solid #000;
+    border-radius: 25px;
+    background-color: aliceblue;
+}
+
+
+.section--cards .skill-points--technical {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px 16px;
+}
+
+.section--cards .value-points {
+    padding-left: 0;
+    list-style: none;
+}
+
+.section--cards .value-points li {
+    margin-bottom: 14px;
+}
+
+.section--cards .section-text > .interest-points {
+    padding-left: 20px;
+}
 
 @media (max-width: 600px) {
     .section {
         grid-template-columns: minmax(0, 1fr);
     }
 
+    .section--cards {
+        grid-template-columns: 1fr;
+    }
+
     .section-image {
         aspect-ratio: 4 / 3;
-    }
-
-    .section--right .section-image,
-    .section--right .section-text {
-        grid-column: 1;
-    }
-
-    .section--right .section-image {
-        grid-row: 1;
-    }
-
-    .section--right .section-text {
-        grid-row: 2;
     }
 }
 
